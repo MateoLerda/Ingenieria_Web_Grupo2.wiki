@@ -126,6 +126,7 @@ Le gusta administrar foros controlando mensajes, y cuidando a los participantes 
 Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio. 
 
 **Usuario General**
+
  Buscar fiestas o eventos en una ubicación deseada, así como ver reseñas, fotos, videos, entre otros, de los mismos. La motivación del usuario sería  poder ir planeando su fin de semana explorando las diversas opciones que cumplan con sus necesidades de ubicación, fecha, precio, etc.
  El usuario entra al sitio web
  Busca con los filtros deseados (ubicación, valoración, etc.)
@@ -133,6 +134,7 @@ Detallar los 3 escenarios de uso principales, explicando la necesidad/motivació
  El usuario ingresa a alguno en específico para ver sus detalles.
 
 **Dueño de Fiesta o Boliche**
+
 Publicar fiestas en particular o la apertura de su boliche en determinada fecha, así como dar todos los detalles del evento. La motivación del dueño sería poder publicitar su evento y así tener un alcance mucho mayor, lo cual signifique en una mayor cantidad de asistencias al mismo, o una mayor visibilidad.
 Entra al sitio web
 Se registra como dueño de fiestas/boliches.
@@ -140,6 +142,7 @@ Crea una nueva publicación.
 Completa todos los datos del evento, así como imágenes, flyers, etc., y lo publica para que los usuarios lo puedan ver.
 
 **Usuario General**
+
 Buscar un evento en específico y adquirir su entrada, para poder confirmar su presencia y ya tenerla. La motivación del usuario en este caso sería la facilidad de poder adquirir en poco tiempo la entrada a un evento al cuál ya sepa que quiere asistir, y así poder despreocuparse luego.
 El usuario entra al sitio web
 Busca el evento específico ya sea por nombre, fecha, ubicación, etc.
