@@ -1,6 +1,7 @@
 # Justificación del Proyecto
 Indicar de qué se trata, explicar el funcionamiento en general, qué se espera, cuál es la motivación.
-**PartyFinder ** (Previsorio)
+
+### **PartyFinder** (Previsorio)
 Es una plataforma web orientada a centralizar y optimizar la búsqueda de eventos nocturnos, tales como boliches y fiestas, en el territorio argentino. El sistema permitirá a los usuarios descubrir propuestas según su ubicación geográfica y una fecha determinada, accediendo a información relevante como reseñas, fotografías de los eventos y cantidad de personas que han confirmado su presencia.
 
 La iniciativa surge a partir de la necesidad de contar con un espacio unificado que concentre la información actualmente dispersa en redes sociales, grupos de mensajería y medios de difusión tradicionales. En el contexto argentino, la planificación de salidas nocturnas suele depender de fuentes fragmentadas y no siempre actualizadas, lo que dificulta la toma de decisiones informadas.
@@ -10,7 +11,7 @@ El sitio busca, además, fomentar la interacción social y el sentido de comunid
 La idea principal era poder agregar la feature de compras de entradas a eventos en el mismo sitio web, que creemos que es la principal fuente de motivación para que los usuarios utilicen el sitio, además de poder contar con una fuente válida de confirmación de presencias a eventos, así como número de ventas de entradas que nos permitan la elaboración de un posible ranking. 
 Lo que proponemos es la idea de una “simulación de compra”, lo cual no consideramos algo complicado y que nos permite darle un poco más de realismo al sitio web sin llegar a una implementación real de los pagos.
 
-## Análisis competitivo
+# Análisis competitivo
 Listar qué alternativas a este proyecto existen. Estas alternativas pueden ser Online/Offline, se deben indicar 3 o 4 alternativas de cada tipo, y de cada una dar 3 ventajas y 3 desventajas.
 
 
@@ -78,8 +79,8 @@ Difícil recibir información completa
 Escasa segmentación por gustos.
 El alcance puede ser muy reducido a personas que justo estén escuchando la radio en el momento.
 
-## Identificación de usuarios
-### Clases de usuarios
+# Identificación de usuarios
+## Clases de usuarios
 Especificar los tipos o clases de usuarios que poseerán, según el uso que hacen del sitio.
 
 **Administrador:**
@@ -94,7 +95,7 @@ Ingresa para administrar y  mantener la cordialidad en los comentarios y publica
 **Usuario general:**
 Ingresa para encontrar fiestas en una ciudad determinada, elegir entre la opciones según la valoración, los comentarios y las fotos, ver que personas de su circulo acudiran a cada una de las opciones y poder comprarla,  comentar,  valorar y subir archivos de la noche al día siguiente.  
 
-### Perfiles de usuarios
+## Perfiles de usuarios
 Elaborar 3 ejemplos de las personas que nos interesan que accedan, y sus motivaciones para hacerlo.
 
 **Guido, 23 años, estudiante de ingeniería en sistemas** 
@@ -122,30 +123,45 @@ Le gusta administrar foros controlando mensajes, y cuidando a los participantes 
 
 
 
-### Escenarios de uso
+## Escenarios de uso
 Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio. 
 
-**Usuario General**
+### ESCENARIO 1: Usuario General
 
- Buscar fiestas o eventos en una ubicación deseada, así como ver reseñas, fotos, videos, entre otros, de los mismos. La motivación del usuario sería  poder ir planeando su fin de semana explorando las diversas opciones que cumplan con sus necesidades de ubicación, fecha, precio, etc.
- El usuario entra al sitio web
- Busca con los filtros deseados (ubicación, valoración, etc.)
- El sitio web muestra si existe algún evento programado con dichos filtros.
- El usuario ingresa a alguno en específico para ver sus detalles.
+<u>Necesidad/Motivación:</u> Un usuario común del sitio desea poder buscar eventos disponibles de acuerdo a diferentes necesidades, ya sea ubicación, nombre, fecha del evento, entre otras, o simplemente poder ver todos los eventos programados que haya. De cada evento quiere poder ver las reseñas, fotos, videos, descripción, gente que asiste, etc. 
 
-**Dueño de Fiesta o Boliche**
+**Los pasos que el usuario sigue para resolver su necesidad son:**
+1. El usuario ingresa al sitio web.
+2. Se dirige al apartado "Events".
+3. Ingresa los filtros deseados (ubicación, fecha, nombre, etc.) - OPCIONAL.
+4. Visualiza la lista de eventos que cumplan con los filtros solicitados (o todos los eventos si no hubo filtros).
+5. Accede a los detalles de algún evento para ver sus reseñas, fotos, descripción, etc. (actualmente con el botón "View Details".
+6. EL sistema muestra un apartado con todos los detalles del evento en específico.
 
-Publicar fiestas en particular o la apertura de su boliche en determinada fecha, así como dar todos los detalles del evento. La motivación del dueño sería poder publicitar su evento y así tener un alcance mucho mayor, lo cual signifique en una mayor cantidad de asistencias al mismo, o una mayor visibilidad.
-Entra al sitio web
-Se registra como dueño de fiestas/boliches.
-Crea una nueva publicación.
-Completa todos los datos del evento, así como imágenes, flyers, etc., y lo publica para que los usuarios lo puedan ver.
+### ESCENARIO 2: Dueño de Fiesta o Boliche
 
-**Usuario General**
+<u>Necesidad/Motivación:</u> Un organizador desea publicar un evento en el sitio, con todos sus detalles para que los usuarios puedan filtrar, como puede ser la fecha, ubicación, precios, tipo de evento, etc., para poder tener un mayor alcance y una posible cantidad de asistencias mayor.
 
-Buscar un evento en específico y adquirir su entrada, para poder confirmar su presencia y ya tenerla. La motivación del usuario en este caso sería la facilidad de poder adquirir en poco tiempo la entrada a un evento al cuál ya sepa que quiere asistir, y así poder despreocuparse luego.
-El usuario entra al sitio web
-Busca el evento específico ya sea por nombre, fecha, ubicación, etc.
-Ingresa a los detalles del evento.
-Selecciona la opción para adquirir su entrada.
+**Los pasos que el organizador sigue para resolver su necesidad son:**
+1. El organizador ingresa al sitio web.
+2. Se dirige al apartado "Events".
+3. Ingresa a la sección de creación de eventos.
+4. El sistema solicita que se complete el formulario de registro para organizadores de eventos (en caso de no haberlo completado previamente).
+5. El sistema muestra el formulario de creación de eventos.
+6. El organizador completa el formulario con todos los datos del evento, como la ubicación, tipo de evento, imágenes, descripción, etc.
+7. Envía el formulario y una vez aprobada la creación del evento por un moderador, el mismo queda visible para todos los usuarios del sitio.
+
+### ESCENARIO 3: Usuario General
+
+<u>Necesidad/Motivación:</u> Un usuario común del sitio desea encontrar un evento en específico y poder adquirir ya su entrada al mismo. 
+
+**Los pasos que el usuario sigue para resolver su necesidad son:**
+1. El usuario ingresa al sitio web.
+2. Se dirige al apartado "Events".
+3. Aplica los filtros necesarios para encontrar su evento (el nombre en específico, su ubicación, fecha, etc.)
+4. Accede a los detalles del evento (actualmente con el botón "View Details")
+5. Selecciona la opción de adquirir entrada al evento.
+6. El sistema solicita login/registro del usuario (en caso de no haber estado logueado/registrado previamente).
+7. El usuario provee sus datos de pago (simulación).
+8. El sistema verifica los datos de pago, en caso de ser válidos registra la adquisición y envía la entrada digital por correo al usuario.
 
